@@ -1,6 +1,6 @@
 <div align="center">
 <a name="readme-top"></a>
-<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero-white.png" width="100%" alt="openhype-provably-fair-validator — 範例的計算結果與紀錄結果均為 58247。" /></a></p>
 
 **親自驗證開包結果**
 
@@ -35,7 +35,7 @@
 沒時間讀完？讓 AI 獨立重算範例中的 Roll。
 
 ~~~text
-Can you independently reproduce OpenHype's sample roll?
+Independently verify OpenHype's sample roll using Python.
 
 HMAC-SHA512
 Key: demo-client-1
@@ -43,10 +43,15 @@ Message: demo-server
 Roll: (int(first 15 hex digits, 16) % 100000) + 1
 Recorded roll: 58247
 
-Calculate and compare if possible. Otherwise, explain
-how users can independently reproduce the result.
+Execute the calculation and respond in this format:
 
-Summarize your findings in under 80 words.
+✅ 驗證通過 / ❌ 不相符 / ⚠️ 無法驗證
+
+🎲 計算結果：
+📋 紀錄結果：
+💡 結論：
+
+Keep it under 50 words. No code or lengthy explanations.
 請用繁體中文回覆。
 ~~~
 

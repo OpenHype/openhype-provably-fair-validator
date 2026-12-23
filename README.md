@@ -1,6 +1,6 @@
 <div align="center">
 <a name="readme-top"></a>
-<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero-white.png" width="100%" alt="openhype-provably-fair-validator — Sample draw with matching calculated and original rolls of 58247." /></a></p>
 
 **Verify your pack opening**
 
@@ -35,7 +35,7 @@ Recalculate the roll and compare it with the recorded result.
 Too long to read? Let AI independently reproduce a sample roll.
 
 ~~~text
-Can you independently reproduce OpenHype's sample roll?
+Independently verify OpenHype's sample roll using Python.
 
 HMAC-SHA512
 Key: demo-client-1
@@ -43,10 +43,15 @@ Message: demo-server
 Roll: (int(first 15 hex digits, 16) % 100000) + 1
 Recorded roll: 58247
 
-Calculate and compare if possible. Otherwise, explain
-how users can independently reproduce the result.
+Execute the calculation and respond in this format:
 
-Summarize your findings in under 80 words.
+✅ Verified / ❌ Mismatch / ⚠️ Unable to verify
+
+🎲 Calculated Roll:
+📋 Recorded Roll:
+💡 Conclusion:
+
+Keep it under 50 words. No code or lengthy explanations.
 Reply in English.
 ~~~
 

@@ -1,6 +1,6 @@
 <div align="center">
 <a name="readme-top"></a>
-<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero-white.png" width="100%" alt="openhype-provably-fair-validator — サンプルで再計算したロールと記録されたロールはどちらも 58247 です。" /></a></p>
 
 **開封結果を自分で検証**
 
@@ -35,7 +35,7 @@
 全文を読む時間がないときは、サンプルのロールを AI に再計算してもらいましょう。
 
 ~~~text
-Can you independently reproduce OpenHype's sample roll?
+Independently verify OpenHype's sample roll using Python.
 
 HMAC-SHA512
 Key: demo-client-1
@@ -43,10 +43,15 @@ Message: demo-server
 Roll: (int(first 15 hex digits, 16) % 100000) + 1
 Recorded roll: 58247
 
-Calculate and compare if possible. Otherwise, explain
-how users can independently reproduce the result.
+Execute the calculation and respond in this format:
 
-Summarize your findings in under 80 words.
+✅ 一致 / ❌ 不一致 / ⚠️ 検証できません
+
+🎲 計算したロール：
+📋 記録されたロール：
+💡 結論：
+
+Keep it under 50 words. No code or lengthy explanations.
 日本語で回答してください。
 ~~~
 
