@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="335" viewBox="0 0 900 335" role="img" aria-labelledby="title" xml:lang="zh-Hans"><title id="title">图 5　Lucky Hit 奖品分配与公共随机数的两项核验</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="335" fill="white"/>
+<text x="31" y="43" text-anchor="start" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">（a）抽取结果</text>
+<rect x="29.0" y="65.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="142" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">结算记录</text>
+<path d="M255 98 H314" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="316.0" y="65.0" width="268" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="450" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">重现票券洗牌</text>
+<path d="M584 98 H643" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="645.0" y="65.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="758" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">比对奖品分配</text>
+<text x="31" y="185" text-anchor="start" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">（b）公共随机数</text>
+<rect x="29.0" y="207.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="142" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">轮次选择规则</text>
+<path d="M255 240 H314" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="316.0" y="207.0" width="268" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="450" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">核对 drand 轮次</text>
+<path d="M584 240 H643" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="645.0" y="207.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="758" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">比对随机数</text>
+<path d="M28 156 H871" fill="none" stroke="#202020" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="450" y="315" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">图 5　Lucky Hit 奖品分配与公共随机数的两项核验</text>
+</svg>

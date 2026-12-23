@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="title" xml:lang="zh-Hans"><title id="title">图 3　抽取值的计算与示例等级区间 [40001, 60000]</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="408" fill="white"/>
+<rect x="26.0" y="27.0" width="226" height="68" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="139" y="56" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">密钥</text>
+<text x="139" y="83" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">demo-client-1</text>
+<rect x="26.0" y="121.0" width="226" height="68" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="139" y="150" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">消息</text>
+<text x="139" y="177" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">demo-server</text>
+<path d="M252 61 H288 V86 H321" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M252 155 H288 V128 H321" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="323.0" y="67.0" width="208" height="80" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="427" y="114" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">HMAC-SHA512</text>
+<path d="M531 107 H587" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="589.0" y="67.0" width="282" height="80" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="730" y="102" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">前 15 个十六进制字符</text>
+<text x="730" y="129" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">0323ed17db55f86</text>
+<path d="M730 147 V209 H629" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="450" y="217" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="italic" font-size="23" fill="#151515">r = (x mod 100000) + 1 = 58247</text>
+<text x="450" y="248" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="18" fill="#151515">x 为上述 15 个十六进制字符表示的整数。</text>
+<path d="M48 315 H852 M48 307 v16 M852 307 v16" fill="none" stroke="#202020" stroke-width="1.6"/>
+<path d="M370 315 H530" fill="none" stroke="#202020" stroke-width="4"/>
+<circle cx="370" cy="315" r="4" fill="#171717" stroke="#191919" stroke-width="1.6"/>
+<circle cx="530" cy="315" r="4" fill="#171717" stroke="#191919" stroke-width="1.6"/>
+<circle cx="516" cy="315" r="5" fill="white" stroke="#191919" stroke-width="1.6"/>
+<text x="516" y="282" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">58247</text>
+<path d="M516 287 V307" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="48" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">1</text>
+<text x="370" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">40001</text>
+<text x="530" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">60000</text>
+<text x="852" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">100000</text>
+<text x="450" y="388" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">图 3　抽取值的计算与示例等级区间 [40001, 60000]</text>
+</svg>

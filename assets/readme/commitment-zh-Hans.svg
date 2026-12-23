@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="356" viewBox="0 0 900 356" role="img" aria-labelledby="title" xml:lang="zh-Hans"><title id="title">图 2　服务器种子承诺的验证过程</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="356" fill="white"/>
+<text x="191" y="39" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">开包前</text>
+<text x="619" y="39" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">服务器种子公开后</text>
+<path d="M345 17 V245" fill="none" stroke="#202020" stroke-width="1" stroke-dasharray="6 5"/>
+<rect x="49.5" y="73.5" width="269" height="73" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="184" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">已保存的公开哈希</text>
+<text x="184" y="132" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">6d22a9ec…44562a15</text>
+<rect x="381.0" y="62.0" width="208" height="48" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="485" y="93" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">盐值</text>
+<rect x="381.0" y="138.0" width="208" height="48" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="485" y="169" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">服务器种子</text>
+<text x="648" y="76" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="17" fill="#151515">密钥</text>
+<path d="M589 86 H706" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="648" y="152" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="17" fill="#151515">消息</text>
+<path d="M589 162 H706" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="708.0" y="63.5" width="166" height="121" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="791" y="131" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">HMAC-SHA256</text>
+<path d="M184 146.5 V233 H372" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M791 184.5 V233 H574" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="374.0" y="207.5" width="198" height="51" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="473" y="240" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">哈希是否相同？</text>
+<text x="450" y="297" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="400" font-style="normal" font-size="18" fill="#151515">图中仅显示哈希的首尾，验证时需比较全部 64 个十六进制字符。</text>
+<text x="450" y="336" text-anchor="middle" font-family="Cambria,Times New Roman,SimSun,Songti SC,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">图 2　服务器种子承诺的验证过程</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img" aria-labelledby="title" xml:lang="en"><title id="title">Fig. 4.   Limited Packs: pool state after successive draws</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="304" fill="white"/>
+<text x="132" y="42" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">Initial pool</text>
+<rect x="28" y="102" width="208" height="56" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="54" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">0</text>
+<path d="M80 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="106" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">1</text>
+<path d="M132 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="158" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">2</text>
+<path d="M184 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="210" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">3</text>
+<text x="132" y="200" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="italic" font-size="21" fill="#151515">N = 4</text>
+<path d="M139 150 l38 -40" fill="none" stroke="#202020" stroke-width="1.5"/>
+<path d="M243 130 H402" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="322.5" y="111" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="italic" font-size="19" fill="#151515">nonce = 1</text>
+<text x="322.5" y="160" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="normal" font-size="18" fill="#151515">Remove 2</text>
+<text x="487" y="42" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">After draw 1</text>
+<rect x="409" y="102" width="156" height="56" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="435" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">0</text>
+<path d="M461 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="487" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">1</text>
+<path d="M513 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="539" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">3</text>
+<text x="487" y="200" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="italic" font-size="21" fill="#151515">N = 3</text>
+<path d="M468 150 l38 -40" fill="none" stroke="#202020" stroke-width="1.5"/>
+<path d="M572 130 H735" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="653.5" y="111" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="italic" font-size="19" fill="#151515">nonce = 2</text>
+<text x="653.5" y="160" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="normal" font-size="18" fill="#151515">Remove 1</text>
+<text x="794" y="42" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">After draw 2</text>
+<rect x="742" y="102" width="104" height="56" fill="none" stroke="#191919" stroke-width="1.5"/>
+<text x="768" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">0</text>
+<path d="M794 102 v56" fill="none" stroke="#202020" stroke-width="1.25"/>
+<text x="820" y="138" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="24" fill="#151515">3</text>
+<text x="794" y="200" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="italic" font-size="21" fill="#151515">N = 2</text>
+<text x="450" y="244" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="400" font-style="normal" font-size="19" fill="#151515">Each cell retains its original position number. N is the remaining count.</text>
+<text x="450" y="284" text-anchor="middle" font-family="Cambria,Times New Roman,Arial,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">Fig. 4.   Limited Packs: pool state after successive draws</text>
+</svg>
