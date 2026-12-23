@@ -1,22 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="335" viewBox="0 0 900 335" role="img" aria-labelledby="title" xml:lang="zh-Hant"><title id="title">圖 5　Lucky Hit 獎品分配與公開亂數的兩項核驗</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="335" fill="white"/>
-<text x="31" y="43" text-anchor="start" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">（a）抽取結果</text>
-<rect x="29.0" y="65.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="142" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">結算紀錄</text>
-<path d="M255 98 H314" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="316.0" y="65.0" width="268" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="450" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">重現票券洗牌</text>
-<path d="M584 98 H643" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="645.0" y="65.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="758" y="105" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">比對獎品分配</text>
-<text x="31" y="185" text-anchor="start" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">（b）公開亂數</text>
-<rect x="29.0" y="207.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="142" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">輪次選取規則</text>
-<path d="M255 240 H314" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="316.0" y="207.0" width="268" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="450" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">核對 drand 輪次</text>
-<path d="M584 240 H643" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="645.0" y="207.0" width="226" height="66" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="758" y="247" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">比對亂數</text>
-<path d="M28 156 H871" fill="none" stroke="#202020" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="450" y="315" text-anchor="middle" font-family="Cambria,Times New Roman,PMingLiU,Songti TC,Microsoft JhengHei,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">圖 5　Lucky Hit 獎品分配與公開亂數的兩項核驗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img" xml:lang="zh-Hant" aria-labelledby="title desc">
+<title id="title">Lucky Hit 驗證</title>
+<desc id="desc">分別核對洗牌與獎品分配，以及 drand 輪次與公開亂數。</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Yu Gothic",sans-serif}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+</style>
+<defs>
+<pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.42" fill="#fff" opacity=".82"/></pattern>
+<filter id="lift" x="-18%" width="136%" y="-28%" height="170%" color-interpolation-filters="sRGB">
+<feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#292623" flood-opacity=".045"/>
+<feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#292623" flood-opacity=".035"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="960" height="396" rx="16" fill="#eeeeee" />
+<rect x="0" y="0" width="960" height="396" rx="16" fill="url(#dots)" />
+<path d="M291 188H299.5 A24 24 0 0 0 323.5 164 V119 A24 24 0 0 1 347.5 95 H356" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<path d="M291 207H299.5 A24 24 0 0 1 323.5 231 V237 A24 24 0 0 0 347.5 261 H356" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<path d="M604 95H613.5 A23.0 23.0 0 0 1 636.5 118.0 V118.0 A23.0 23.0 0 0 0 659.5 141 H669" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<path d="M604 261H612.5 A24 24 0 0 1 636.5 285 V286 A24 24 0 0 0 660.5 310 H669" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<rect x="43" y="90" width="55" height="25" rx="12.5" fill="white" filter="url(#lift)"/>
+<text x="70.5" y="108" font-size="15" font-weight="650" fill="#141414" text-anchor="middle" letter-spacing="0">開始</text>
+<rect x="43" y="122" width="248" height="151" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M6 2h8l5 5v14H5V3Z M14 2v6h5 M9 12h6m-6 4h4" transform="translate(55 133) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="148" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">已結算抽獎</text>
+<circle cx="263" cy="143" r="1.7" fill="#888" />
+<circle cx="269" cy="143" r="1.7" fill="#888" />
+<circle cx="275" cy="143" r="1.7" fill="#888" />
+<rect x="51" y="162" width="232" height="60" rx="11" fill="#f5f5f5" />
+<text x="62" y="185" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">紀錄</text>
+<text x="272" y="185" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">Lucky Hit</text>
+<text x="62" y="209" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">票券</text>
+<text x="272" y="209" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">編號與歸屬</text>
+<rect x="51" y="225" width="232" height="36" rx="11" fill="#f5f5f5" />
+<circle cx="69" cy="243" r="6.7" fill="#c3c3c3" />
+<path d="M12 11v5m0-9v.1" transform="translate(62.5 236.5) scale(0.5417)" fill="none" stroke="white" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="248" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">亂數來源</text>
+<text x="272" y="248" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">drand</text>
+<rect x="356" y="41" width="248" height="109" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M3 6h2q3 0 5 4l4 6q1.4 2 4 2h3m-3-3 3 3-3 3 M3 18h2q3 0 5-4M14 8q1.4-2 4-2h3m-3-3 3 3-3 3" transform="translate(368 52) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="393" y="67" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">票券洗牌</text>
+<circle cx="576" cy="62" r="1.7" fill="#888" />
+<circle cx="582" cy="62" r="1.7" fill="#888" />
+<circle cx="588" cy="62" r="1.7" fill="#888" />
+<rect x="364" y="81" width="232" height="60" rx="11" fill="#f5f5f5" />
+<text x="375" y="104" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">種子</text>
+<text x="585" y="104" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">依紀錄計算</text>
+<text x="375" y="128" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">亂數</text>
+<text x="585" y="128" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">抽獎紀錄</text>
+<rect x="356" y="207" width="248" height="108" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M12 2a10 10 0 1 1-.01 0ZM12 6v6l4 2" transform="translate(368 218) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="393" y="233" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">選擇輪次</text>
+<circle cx="576" cy="228" r="1.7" fill="#888" />
+<circle cx="582" cy="228" r="1.7" fill="#888" />
+<circle cx="588" cy="228" r="1.7" fill="#888" />
+<rect x="364" y="247" width="232" height="60" rx="11" fill="#f5f5f5" />
+<text x="375" y="270" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">時間</text>
+<text x="585" y="270" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">銷售結束</text>
+<text x="375" y="294" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">規則</text>
+<text x="585" y="294" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">輪次偏移量</text>
+<rect x="669" y="88" width="248" height="107" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M12 2a7 7 0 1 1-.01 0ZM7 14 5 22l7-3 7 3-2-8" transform="translate(681 99) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706" y="114" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">抽獎結果</text>
+<circle cx="889" cy="109" r="1.7" fill="#888" />
+<circle cx="895" cy="109" r="1.7" fill="#888" />
+<circle cx="901" cy="109" r="1.7" fill="#888" />
+<rect x="677" y="128" width="232" height="58" rx="11" fill="#f5f5f5" />
+<text x="688" y="149" font-size="14.8" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">比對獎品分配</text>
+<text x="688" y="173" font-size="15.6" font-weight="540" fill="#141414" text-anchor="start" letter-spacing="0">重播結果與紀錄</text>
+<rect x="669" y="256" width="248" height="107" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M12 2a10 10 0 1 1-.01 0ZM2 12h20M12 2Q3 12 12 22Q21 12 12 2" transform="translate(681 267) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706" y="282" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">公開亂數</text>
+<circle cx="889" cy="277" r="1.7" fill="#888" />
+<circle cx="895" cy="277" r="1.7" fill="#888" />
+<circle cx="901" cy="277" r="1.7" fill="#888" />
+<rect x="677" y="296" width="232" height="58" rx="11" fill="#f5f5f5" />
+<text x="688" y="317" font-size="14.8" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">比對亂數</text>
+<text x="688" y="341" font-size="15.6" font-weight="540" fill="#141414" text-anchor="start" letter-spacing="0">drand 與抽獎紀錄</text>
+<circle cx="291" cy="188" r="6.2" fill="#191919" /><circle cx="291" cy="188" r="2.3" fill="#fff" />
+<circle cx="356" cy="95" r="6.2" fill="#191919" /><circle cx="356" cy="95" r="2.3" fill="#fff" />
+<circle cx="291" cy="207" r="6.2" fill="#191919" /><circle cx="291" cy="207" r="2.3" fill="#fff" />
+<circle cx="356" cy="261" r="6.2" fill="#191919" /><circle cx="356" cy="261" r="2.3" fill="#fff" />
+<circle cx="604" cy="95" r="6.2" fill="#191919" /><circle cx="604" cy="95" r="2.3" fill="#fff" />
+<circle cx="669" cy="141" r="6.2" fill="#191919" /><circle cx="669" cy="141" r="2.3" fill="#fff" />
+<circle cx="604" cy="261" r="6.2" fill="#191919" /><circle cx="604" cy="261" r="2.3" fill="#fff" />
+<circle cx="669" cy="310" r="6.2" fill="#191919" /><circle cx="669" cy="310" r="2.3" fill="#fff" />
 </svg>

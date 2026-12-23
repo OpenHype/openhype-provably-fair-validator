@@ -1,31 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="title" xml:lang="ja"><title id="title">図 3　ロールの計算と架空の等級範囲 [40001, 60000]</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#151515"/></marker></defs><rect width="900" height="408" fill="white"/>
-<rect x="26.0" y="27.0" width="226" height="68" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="139" y="56" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">鍵</text>
-<text x="139" y="83" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">demo-client-1</text>
-<rect x="26.0" y="121.0" width="226" height="68" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="139" y="150" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">メッセージ</text>
-<text x="139" y="177" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">demo-server</text>
-<path d="M252 61 H288 V86 H321" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<path d="M252 155 H288 V128 H321" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="323.0" y="67.0" width="208" height="80" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="427" y="114" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">HMAC-SHA512</text>
-<path d="M531 107 H587" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="589.0" y="67.0" width="282" height="80" fill="none" stroke="#191919" stroke-width="1.5"/>
-<text x="730" y="102" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="normal" font-size="20" fill="#151515">先頭の 16 進数 15 桁</text>
-<text x="730" y="129" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="20" fill="#151515">0323ed17db55f86</text>
-<path d="M730 147 V209 H629" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<text x="450" y="217" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="italic" font-size="23" fill="#151515">r = (x mod 100000) + 1 = 58247</text>
-<text x="450" y="248" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="400" font-style="normal" font-size="18" fill="#151515">x は上記の 16 進数 15 桁を整数に変換した値。</text>
-<path d="M48 315 H852 M48 307 v16 M852 307 v16" fill="none" stroke="#202020" stroke-width="1.6"/>
-<path d="M370 315 H530" fill="none" stroke="#202020" stroke-width="4"/>
-<circle cx="370" cy="315" r="4" fill="#171717" stroke="#191919" stroke-width="1.6"/>
-<circle cx="530" cy="315" r="4" fill="#171717" stroke="#191919" stroke-width="1.6"/>
-<circle cx="516" cy="315" r="5" fill="white" stroke="#191919" stroke-width="1.6"/>
-<text x="516" y="282" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">58247</text>
-<path d="M516 287 V307" fill="none" stroke="#202020" stroke-width="1.6" marker-end="url(#arr)"/>
-<text x="48" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">1</text>
-<text x="370" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">40001</text>
-<text x="530" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">60000</text>
-<text x="852" y="345" text-anchor="middle" font-family="Consolas,monospace" font-weight="400" font-style="normal" font-size="19" fill="#151515">100000</text>
-<text x="450" y="388" text-anchor="middle" font-family="Cambria,Times New Roman,Yu Mincho,MS Mincho,Yu Gothic,serif" font-weight="700" font-style="normal" font-size="21" fill="#151515">図 3　ロールの計算と架空の等級範囲 [40001, 60000]</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" xml:lang="ja" aria-labelledby="title desc">
+<title id="title">ロールの計算</title>
+<desc id="desc">再計算した 58247 は架空の範囲 40001～60000 に入ります。実際のパックの確率とは無関係です。</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Yu Gothic",sans-serif}
+.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+</style>
+<defs>
+<pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.42" fill="#fff" opacity=".82"/></pattern>
+<filter id="lift" x="-18%" width="136%" y="-28%" height="170%" color-interpolation-filters="sRGB">
+<feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#292623" flood-opacity=".045"/>
+<feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#292623" flood-opacity=".035"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="960" height="370" rx="16" fill="#eeeeee" />
+<rect x="0" y="0" width="960" height="370" rx="16" fill="url(#dots)" />
+<path d="M291 165H299.5 A24 24 0 0 1 323.5 189 V217 A24 24 0 0 0 347.5 241 H356" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<path d="M604 241H612.5 A24 24 0 0 0 636.5 217 V166 A24 24 0 0 1 660.5 142 H669" fill="none" stroke="#191919" stroke-width="4.1" stroke-linejoin="round"/>
+<rect x="43" y="58" width="55" height="25" rx="12.5" fill="white" filter="url(#lift)"/>
+<text x="70.5" y="76" font-size="15" font-weight="650" fill="#141414" text-anchor="middle" letter-spacing="0">開始</text>
+<rect x="43" y="90" width="248" height="149" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M13 14a6.5 6.5 0 1 0-3-3L2 19v3h5v-3h3v-3h1Z M16.5 7.5h.1" transform="translate(55 101) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="116" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="-0.5">HMAC-SHA512</text>
+<circle cx="263" cy="111" r="1.7" fill="#888" />
+<circle cx="269" cy="111" r="1.7" fill="#888" />
+<circle cx="275" cy="111" r="1.7" fill="#888" />
+<rect x="51" y="130" width="232" height="60" rx="11" fill="#f5f5f5" />
+<text x="62" y="153" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">鍵</text>
+<text x="272" y="153" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">demo-client-1</text>
+<text x="62" y="177" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">メッセージ</text>
+<text x="272" y="177" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">demo-server</text>
+<rect x="51" y="193" width="232" height="36" rx="11" fill="#f5f5f5" />
+<circle cx="69" cy="211" r="6.7" fill="#c3c3c3" />
+<path d="M12 11v5m0-9v.1" transform="translate(62.5 204.5) scale(0.5417)" fill="none" stroke="white" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="81" y="216" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="-0.32">Nonce</text>
+<text x="272" y="216" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">1</text>
+<rect x="356" y="149" width="248" height="184" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M8 5 1.5 12 8 19 M16 5l6.5 7-6.5 7" transform="translate(368 160) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="393" y="175" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">ロールを計算</text>
+<circle cx="576" cy="170" r="1.7" fill="#888" />
+<circle cx="582" cy="170" r="1.7" fill="#888" />
+<circle cx="588" cy="170" r="1.7" fill="#888" />
+<rect x="364" y="189" width="232" height="58" rx="11" fill="#f5f5f5" />
+<text x="375" y="210" font-size="14.8" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">先頭 15 桁の 16 進数</text>
+<text x="375" y="234" font-size="15.6" font-weight="540" fill="#141414" text-anchor="start" letter-spacing="0" class="mono">x = 0x0323ed17db55f86</text>
+<rect x="364" y="250" width="232" height="36" rx="11" fill="#f5f5f5" />
+<text x="375" y="273" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">計算式</text>
+<text x="585" y="273" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">(x mod 100000) + 1</text>
+<rect x="364" y="289" width="232" height="36" rx="11" fill="#f5f5f5" />
+<circle cx="382" cy="307" r="6.7" fill="#c3c3c3" />
+<path d="M12 11v5m0-9v.1" transform="translate(375.5 300.5) scale(0.5417)" fill="none" stroke="white" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="312" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="-0.32">Roll</text>
+<text x="585" y="312" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="-0.32">58247</text>
+<rect x="669" y="60" width="248" height="163" rx="17" fill="#fff" filter="url(#lift)"/>
+<path d="M3 6v12m18-12v12M3 12h5m8 0h5M12 8a4 4 0 1 1-.01 0Z" transform="translate(681 71) scale(0.7500)" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706" y="86" font-size="16.6" font-weight="650" fill="#141414" text-anchor="start" letter-spacing="0">架空の等級区間</text>
+<circle cx="889" cy="81" r="1.7" fill="#888" />
+<circle cx="895" cy="81" r="1.7" fill="#888" />
+<circle cx="901" cy="81" r="1.7" fill="#888" />
+<rect x="677" y="100" width="232" height="36" rx="11" fill="#f5f5f5" />
+<text x="688" y="123" font-size="15" font-weight="450" fill="#737373" text-anchor="start" letter-spacing="0">範囲</text>
+<text x="898" y="123" font-size="15.1" font-weight="540" fill="#141414" text-anchor="end" letter-spacing="0">40001 – 60000</text>
+<rect x="677" y="139" width="232" height="75" rx="11" fill="#f5f5f5" />
+<rect x="691" y="163" width="204" height="6" rx="3" fill="#dadada" />
+<rect x="772.6" y="163" width="40.800000000000004" height="6" rx="1" fill="#191919" />
+<circle cx="809.82" cy="166" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="691" y="196" font-size="13.6" font-weight="500" fill="#737373" text-anchor="start" letter-spacing="-0.32">1</text>
+<text x="809.82" y="196" font-size="14.8" font-weight="650" fill="#141414" text-anchor="middle" letter-spacing="-0.5">58247</text>
+<text x="895" y="196" font-size="13.6" font-weight="450" fill="#737373" text-anchor="end" letter-spacing="-0.32">100000</text>
+<circle cx="291" cy="165" r="6.2" fill="#191919" /><circle cx="291" cy="165" r="2.3" fill="#fff" />
+<circle cx="356" cy="241" r="6.2" fill="#191919" /><circle cx="356" cy="241" r="2.3" fill="#fff" />
+<circle cx="604" cy="241" r="6.2" fill="#191919" /><circle cx="604" cy="241" r="2.3" fill="#fff" />
+<circle cx="669" cy="142" r="6.2" fill="#191919" /><circle cx="669" cy="142" r="2.3" fill="#fff" />
 </svg>
