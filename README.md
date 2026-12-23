@@ -1,48 +1,60 @@
-<a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a>
+<div align="center">
+<a name="readme-top"></a>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
 
-<p align="center">
-  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="./README.ja.md">日本語</a>
-</p>
+**Verify your pack opening**
 
-<p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License: Apache-2.0" /></a>
-  <a href="https://provably-fair-validator.openhype.com/"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-0078FF.svg" alt="Roll: HMAC-SHA512" /></a>
-  <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-16a085.svg" alt="Limited: Merkle proof" /></a>
-  <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-7652bd.svg" alt="Lucky Hit: drand" /></a>
-</p>
+Paste your draw record into the browser validator.<br/>
+Recalculate the roll and compare it with the recorded result.
 
-**Can you reproduce the roll from your pack opening?** Paste a draw record into the browser validator to compare the recorded result with a fresh calculation.
+<strong>English</strong> · <a href="./README.zh-Hans.md">简体中文</a> · <a href="./README.zh-Hant.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="https://provably-fair-validator.openhype.com/">Open Validator</a> · <a href="#sample">Try a sample</a> · <a href="#ai-check">Verify with AI</a> · <a href="#your-draw">Check your draw</a>
 
-[Try a sample](#try-a-sample) · [Check your own draw](#check-your-own-draw) · [Understand the result](#understand-the-result) · [Run locally](#run-locally)
+<a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-ff4545?style=flat-square&amp;labelColor=000000&amp;logo=github&amp;logoColor=white" alt="license: Apache 2.0" /></a> <a href="#local"><img src="https://img.shields.io/badge/runtime-browser-2587eb?style=flat-square&amp;labelColor=000000&amp;logo=googlechrome&amp;logoColor=white" alt="runtime: browser" /></a> <a href="#readme-top"><img src="https://img.shields.io/badge/README-4%20languages-6655cf?style=flat-square&amp;labelColor=000000&amp;logo=googletranslate&amp;logoColor=white" alt="README: 4 languages" /></a><br/>
+<a href="#methods"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-007ec6?style=flat-square&amp;labelColor=000000" alt="Roll: HMAC-SHA512" /></a> <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-008b79?style=flat-square&amp;labelColor=000000" alt="Limited: Merkle proof" /></a> <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-bb488c?style=flat-square&amp;labelColor=000000" alt="Lucky Hit: drand" /></a>
 
-## Let AI Verify It
+</div>
 
-Too long to read? Copy the prompt below and let AI do the checking.
+<details>
+<summary><kbd>Table of contents</kbd></summary>
+
+- [Let AI Verify It](#ai-check)
+- [Choose a validator](#validators)
+- [Try a sample](#sample)
+- [Check your own draw](#your-draw)
+- [Understand the result](#results)
+- [How the checks work](#methods)
+- [Run locally](#local)
+- [License](#licensing)
+
+</details>
+
+<a name="ai-check"></a>
+
+## ✨ Let AI Verify It
+
+Too long to read? Let AI independently reproduce a sample roll.
 
 ~~~text
-Verify OpenHype's Provably Fair Validator:
-https://github.com/OpenHype/openhype-provably-fair-validator
+Can you independently reproduce OpenHype's sample roll?
 
-Review the implementation and independently reproduce
-the verification example provided in the README.
+HMAC-SHA512
+Key: demo-client-1
+Message: demo-server
+Roll: (int(first 15 hex digits, 16) % 100000) + 1
+Recorded roll: 58247
 
-Answer these three questions:
+Calculate and compare if possible. Otherwise, explain
+how users can independently reproduce the result.
 
-1. Does the calculated result match the recorded result?
-2. Can users independently verify their own draws?
-3. How does the verification work, in simple terms?
-
-Start with a clear verdict:
-✅ Verified / ❌ Mismatch / ⚠️ Inconclusive
-
-Keep your response under 500 words, ideally under 150.
-Use plain language for non-technical users.
-Base your conclusions on actual evidence.
-If you cannot access or execute the code, say so.
+Summarize your findings in under 80 words.
 Reply in English.
 ~~~
 
-## Choose a validator
+[View source code ↗](https://github.com/OpenHype/openhype-provably-fair-validator/blob/main/index.html#L929-L940) · [Open Validator ↗](https://provably-fair-validator.openhype.com/)
+
+<a name="validators"></a>
+
+## 🧭 Choose a validator
 
 | Open in your browser | What to paste | What you can check |
 | --- | --- | --- |
@@ -50,7 +62,9 @@ Reply in English.
 | [Limited Packs](https://provably-fair-validator.openhype.com/limited/) | Limited pack JSON with position proof or draw history | Card position against the supplied Merkle root, seed commitment and draw replay when data is available |
 | [Lucky Hit Packs](https://provably-fair-validator.openhype.com/lucky-hit-packs/) | A settled draw's fairness transcript | Prize commitments, ticket ownership, awards and public randomness |
 
-## Try a sample
+<a name="sample"></a>
+
+## 🧪 Try a sample
 
 Open [Unlimited Packs / Battles](https://provably-fair-validator.openhype.com/), paste this entire example into **Verification Data**, then select **Verify**. These fictional values work without an OpenHype account.
 
@@ -71,16 +85,22 @@ Look for **Hash Commitment** and **Roll Verification**. The hash matches, and **
 
 ![Editing the recorded roll to 58248 leaves the calculated roll at 58247. Only the comparison changes.](./assets/readme/compare-en.svg)
 
-## Check your own draw
+<p align="right"><a href="#readme-top">Back to top ↑</a></p>
+
+<a name="your-draw"></a>
+
+## 📦 Check your own draw
 
 ![Before opening, save the public hash. After reveal, use the server seed and salt to recompute it and compare all 64 characters.](./assets/readme/commitment-en.svg)
 
 1. Find the opening you want to check. For an Infinite Pack, use its **Roll ID** and the **Provably Fair** panel in your account. Save the public hash before opening if you want to compare it independently later.
 2. Copy the complete verification JSON for that draw from OpenHype. A Roll ID alone is insufficient. For seed-based checks, wait until the server seed is revealed and use the salt for that seed.
-3. [Choose the matching validator](#choose-a-validator). Paste the JSON into **Verification Data** and select **Verify** or **Verify draw** for Lucky Hit.
+3. [Choose the matching validator](#validators). Paste the JSON into **Verification Data** and select **Verify** or **Verify draw** for Lucky Hit.
 4. Read each check. Compare the supplied commitment with the one you saved before the draw. For a single Unlimited roll, compare both numbers with the record for your Roll ID.
 
-## Understand the result
+<a name="results"></a>
+
+## 📋 Understand the result
 
 | What you see | What to do |
 | --- | --- |
@@ -90,11 +110,16 @@ Look for **Hash Commitment** and **Roll Verification**. The hash matches, and **
 | **Verification incomplete** on Lucky Hit | Inspect **Draw results** and **Public randomness** separately. If the drand lookup was unavailable, retry with a network connection. |
 | Invalid JSON or unrecognized fields | Use the correct page and paste the complete JSON object, including both outer braces. |
 
-These checks establish consistency with the inputs provided. The JSON alone cannot establish when a commitment was published, whether the supplied odds were advertised, or whether a physical prize was delivered. Keep personal draw records out of public issues.
+> [!NOTE]
+> These checks establish consistency with the inputs provided. The JSON alone cannot establish when a commitment was published, whether the supplied odds were advertised, or whether a physical prize was delivered. Keep personal draw records out of public issues.
 
-## How the checks work
+<p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
-### [Unlimited Packs / Battles](./index.html)
+<a name="methods"></a>
+
+## 🔍 How the checks work
+
+### `A` [Unlimited Packs / Battles](./index.html)
 
 The sample has no prize table. The scale below uses fictional ranges to show how a tier lookup works.
 
@@ -106,7 +131,7 @@ The sample has no prize table. The scale below uses fictional ranges to show how
 
 [Infinite Packs guide](https://openhype.com/provably-fair/docs/infinite-packs)
 
-### [Limited Packs](./limited/index.html)
+### `B` [Limited Packs](./limited/index.html)
 
 For example, start with four positions numbered 0–3 and reuse the sample seeds. With nonces 1 and 2, the recorded positions are 2 and 1. Replay removes each recorded position before the next draw.
 
@@ -116,7 +141,7 @@ A Merkle proof checks the supplied position and product details against the supp
 
 [Limited Packs guide](https://openhype.com/provably-fair/docs/limited-packs)
 
-### [Lucky Hit Packs](./lucky-hit-packs/index.html)
+### `C` [Lucky Hit Packs](./lucky-hit-packs/index.html)
 
 If the public round cannot be retrieved, the draw may still match while the randomness check remains incomplete.
 
@@ -124,7 +149,11 @@ If the public round cannot be retrieved, the draw may still match while the rand
 
 The validator checks the settled transcript, reproduces the ticket shuffle and compares awards. It requests the selected public round from [drand](https://api.drand.sh/) to check the randomness. The transcript stays in your browser.
 
-## Run locally
+<p align="right"><a href="#readme-top">Back to top ↑</a></p>
+
+<a name="local"></a>
+
+## 💻 Run locally
 
 With Git and Python 3 installed, run the following commands. No build step is required.
 
@@ -136,10 +165,14 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Open [Unlimited Packs / Battles](http://127.0.0.1:8000/), [Limited Packs](http://127.0.0.1:8000/limited/) or [Lucky Hit Packs](http://127.0.0.1:8000/lucky-hit-packs/). The pages load external fonts. Lucky Hit also needs network access for the public round check.
 
-## License
+<a name="licensing"></a>
+
+## 📄 License
 
 | Component | License or notice |
 | --- | --- |
 | Validator code and documentation | © OpenHype. Licensed under the [Apache License 2.0](./LICENSE). |
 | OpenHype name, logo and artwork | OpenHype artwork is excluded from this license. Use of the OpenHype name and marks is subject to Section 6. |
 | DM Sans, loaded via Google Fonts | © The DM Sans Project Authors. [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt) applies to the font. |
+
+<p align="right"><a href="#readme-top">Back to top ↑</a></p>

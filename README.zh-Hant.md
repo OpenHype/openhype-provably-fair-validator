@@ -1,46 +1,60 @@
-<a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a>
+<div align="center">
+<a name="readme-top"></a>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
 
-<p align="center">
-  <a href="./README.md">English</a> &nbsp;·&nbsp; <a href="./README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="./README.ja.md">日本語</a>
-</p>
+**親自驗證開包結果**
 
-<p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License: Apache-2.0" /></a>
-  <a href="https://provably-fair-validator.openhype.com/"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-0078FF.svg" alt="Roll: HMAC-SHA512" /></a>
-  <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-16a085.svg" alt="Limited: Merkle proof" /></a>
-  <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-7652bd.svg" alt="Lucky Hit: drand" /></a>
-</p>
+將開包紀錄貼到瀏覽器中的驗證器。<br/>
+重新計算 Roll，看看是否與紀錄中的數字一致。
 
-**開包記錄裡的數字能復算出來嗎？** 把驗證資料貼上到瀏覽器裡的驗證器，比較原始記錄和重新計算的結果。
+<a href="./README.md">English</a> · <a href="./README.zh-Hans.md">简体中文</a> · <strong>繁體中文</strong> · <a href="./README.ja.md">日本語</a> · <a href="https://provably-fair-validator.openhype.com/">開啟驗證器</a> · <a href="#sample">試用範例</a> · <a href="#ai-check">用 AI 驗證</a> · <a href="#your-draw">驗證自己的紀錄</a>
 
-## 讓 AI 來驗證
+<a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-ff4545?style=flat-square&amp;labelColor=000000&amp;logo=github&amp;logoColor=white" alt="license: Apache 2.0" /></a> <a href="#local"><img src="https://img.shields.io/badge/runtime-browser-2587eb?style=flat-square&amp;labelColor=000000&amp;logo=googlechrome&amp;logoColor=white" alt="runtime: browser" /></a> <a href="#readme-top"><img src="https://img.shields.io/badge/README-4%20languages-6655cf?style=flat-square&amp;labelColor=000000&amp;logo=googletranslate&amp;logoColor=white" alt="README: 4 languages" /></a><br/>
+<a href="#methods"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-007ec6?style=flat-square&amp;labelColor=000000" alt="Roll: HMAC-SHA512" /></a> <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-008b79?style=flat-square&amp;labelColor=000000" alt="Limited: Merkle proof" /></a> <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-bb488c?style=flat-square&amp;labelColor=000000" alt="Lucky Hit: drand" /></a>
 
-沒時間讀完全文？複製下方的提示詞，讓 AI 幫你核對。
+</div>
+
+<details>
+<summary><kbd>目錄</kbd></summary>
+
+- [讓 AI 來驗證](#ai-check)
+- [選擇驗證器](#validators)
+- [試用示例](#sample)
+- [驗證自己的記錄](#your-draw)
+- [如何解讀結果](#results)
+- [驗證原理](#methods)
+- [本地執行](#local)
+- [授權條款](#licensing)
+
+</details>
+
+<a name="ai-check"></a>
+
+## ✨ 讓 AI 來驗證
+
+沒時間讀完？讓 AI 獨立重算範例中的 Roll。
 
 ~~~text
-Verify OpenHype's Provably Fair Validator:
-https://github.com/OpenHype/openhype-provably-fair-validator
+Can you independently reproduce OpenHype's sample roll?
 
-Review the implementation and independently reproduce
-the verification example provided in the README.
+HMAC-SHA512
+Key: demo-client-1
+Message: demo-server
+Roll: (int(first 15 hex digits, 16) % 100000) + 1
+Recorded roll: 58247
 
-Answer these three questions:
+Calculate and compare if possible. Otherwise, explain
+how users can independently reproduce the result.
 
-1. Does the calculated result match the recorded result?
-2. Can users independently verify their own draws?
-3. How does the verification work, in simple terms?
-
-Start with a clear verdict:
-✅ Verified / ❌ Mismatch / ⚠️ Inconclusive
-
-Keep your response under 500 words, ideally under 150.
-Use plain language for non-technical users.
-Base your conclusions on actual evidence.
-If you cannot access or execute the code, say so.
+Summarize your findings in under 80 words.
 請用繁體中文回覆。
 ~~~
 
-## 選擇驗證器
+[查看原始碼 ↗](https://github.com/OpenHype/openhype-provably-fair-validator/blob/main/index.html#L929-L940) · [開啟驗證器 ↗](https://provably-fair-validator.openhype.com/)
+
+<a name="validators"></a>
+
+## 🧭 選擇驗證器
 
 | 線上入口 | 需要的資料 | 可核對的內容 |
 | --- | --- | --- |
@@ -48,7 +62,9 @@ If you cannot access or execute the code, say so.
 | [Limited Packs](https://provably-fair-validator.openhype.com/limited/) | 含位置證明或抽取歷史的限量包 JSON | 卡牌位置、種子承諾和歷史回放 |
 | [Lucky Hit Packs](https://provably-fair-validator.openhype.com/lucky-hit-packs/) | 已結算抽取的完整驗證記錄 | 獎品承諾、票券歸屬、獎品分配和公共隨機數 |
 
-## 試用示例
+<a name="sample"></a>
+
+## 🧪 試用示例
 
 開啟 [Unlimited Packs / Battles](https://provably-fair-validator.openhype.com/)，將下面的示例完整貼上到 **Verification Data**，點選 **Verify**。這是一組虛構資料，無需登入。
 
@@ -69,7 +85,11 @@ If you cannot access or execute the code, say so.
 
 ![把紀錄改成 58248 後，重算值仍為 58247，比對結果從一致變為不一致。](./assets/readme/compare-zh-Hant.svg)
 
-## 驗證自己的記錄
+<p align="right"><a href="#readme-top">回到頂端 ↑</a></p>
+
+<a name="your-draw"></a>
+
+## 📦 驗證自己的記錄
 
 ![開包前保存公開雜湊值，種子公開後用伺服器種子和鹽值重算，比對全部 64 個字元。](./assets/readme/commitment-zh-Hant.svg)
 
@@ -78,7 +98,9 @@ If you cannot access or execute the code, say so.
 3. 選擇對應入口，貼上到 **Verification Data**，點選 **Verify**。Lucky Hit 使用 **Verify draw**。
 4. 逐項檢視結果，將記錄中的承諾與之前儲存的值核對。單次 Unlimited 抽取還要核對原始數字和重算數字。
 
-## 如何解讀結果
+<a name="results"></a>
+
+## 📋 如何解讀結果
 
 | 頁面提示 | 下一步 |
 | --- | --- |
@@ -88,11 +110,16 @@ If you cannot access or execute the code, say so.
 | **Verification incomplete** | 分別檢視 Lucky Hit 的 **Draw results** 和 **Public randomness**。若 drand 查詢失敗，請聯網重試。 |
 | JSON 格式或欄位錯誤 | 確認入口，複製包含首尾大括號的完整 JSON。 |
 
-驗證範圍限於所提供資料的一致性。僅憑 JSON 無法確認承諾釋出時間、宣傳機率或實物交付情況。請勿在公開 Issue 中貼上個人記錄。
+> [!NOTE]
+> 驗證範圍限於所提供資料的一致性。僅憑 JSON 無法確認承諾釋出時間、宣傳機率或實物交付情況。請勿在公開 Issue 中貼上個人記錄。
 
-## 驗證原理
+<p align="right"><a href="#readme-top">回到頂端 ↑</a></p>
 
-### [Unlimited Packs / Battles](./index.html)
+<a name="methods"></a>
+
+## 🔍 驗證原理
+
+### `A` [Unlimited Packs / Battles](./index.html)
 
 範例 JSON 沒有獎品表。下圖用虛構區間說明如何查找等級。
 
@@ -104,7 +131,7 @@ If you cannot access or execute the code, say so.
 
 [Infinite Packs 說明](https://openhype.com/provably-fair/docs/infinite-packs)
 
-### [Limited Packs](./limited/index.html)
+### `B` [Limited Packs](./limited/index.html)
 
 假設獎池有 4 個位置，編號為 0 到 3。沿用範例中的種子，nonce 依序為 1、2，紀錄的位置依序為 2、1。重播時，每次抽取後都移除紀錄中的位置。
 
@@ -114,7 +141,7 @@ Merkle 證明用於核對位置、商品資訊與所提供的根值。完整回�
 
 [Limited Packs 說明](https://openhype.com/provably-fair/docs/limited-packs)
 
-### [Lucky Hit Packs](./lucky-hit-packs/index.html)
+### `C` [Lucky Hit Packs](./lucky-hit-packs/index.html)
 
 如果無法取得公開輪次的資料，抽取結果可能一致，但公開亂數仍待核實。
 
@@ -122,7 +149,11 @@ Merkle 證明用於核對位置、商品資訊與所提供的根值。完整回�
 
 驗證器根據已結算的記錄重現票券洗牌並比較獎品分配。頁面向 [drand](https://api.drand.sh/) 查詢指定輪次的公共隨機數，驗證記錄留在瀏覽器中。
 
-## 本地執行
+<p align="right"><a href="#readme-top">回到頂端 ↑</a></p>
+
+<a name="local"></a>
+
+## 💻 本地執行
 
 安裝 Git 和 Python 3 後執行以下命令，無需構建。
 
@@ -134,10 +165,14 @@ python -m http.server 8000 --bind 127.0.0.1
 
 開啟 [Unlimited Packs / Battles](http://127.0.0.1:8000/)、[Limited Packs](http://127.0.0.1:8000/limited/) 或 [Lucky Hit Packs](http://127.0.0.1:8000/lucky-hit-packs/)。頁面載入外部字型，Lucky Hit 的公共隨機數檢查需要聯網。
 
-## License
+<a name="licensing"></a>
+
+## 📄 授權條款
 
 | 專案 | 許可說明 |
 | --- | --- |
 | 驗證器程式碼和文件 | © OpenHype。驗證器程式碼與文件採用 [Apache License 2.0](./LICENSE)。 |
 | OpenHype 名稱、標誌和視覺素材 | OpenHype 視覺素材不在本授權範圍內。名稱與商標的使用請參閱授權條款第 6 條。 |
 | 透過 Google Fonts 載入的 DM Sans | © The DM Sans Project Authors。字型適用 [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt)。 |
+
+<p align="right"><a href="#readme-top">回到頂端 ↑</a></p>

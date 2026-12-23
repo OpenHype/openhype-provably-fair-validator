@@ -1,46 +1,60 @@
-<a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a>
+<div align="center">
+<a name="readme-top"></a>
+<p><a href="https://provably-fair-validator.openhype.com/"><img src="./assets/readme/hero.jpg" width="100%" alt="OpenHype Provably Fair Validator. Unbox the code. Now open source on GitHub." /></a></p>
 
-<p align="center">
-  <a href="./README.md">English</a> &nbsp;·&nbsp; <a href="./README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <strong>日本語</strong>
-</p>
+**開封結果を自分で検証**
 
-<p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License: Apache-2.0" /></a>
-  <a href="https://provably-fair-validator.openhype.com/"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-0078FF.svg" alt="Roll: HMAC-SHA512" /></a>
-  <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-16a085.svg" alt="Limited: Merkle proof" /></a>
-  <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-7652bd.svg" alt="Lucky Hit: drand" /></a>
-</p>
+ブラウザの検証ツールに開封データを貼り付けます。<br/>
+ロールを再計算して、記録された数値と照合できます。
 
-**開封履歴の数字を自分で再現してみましょう。** ブラウザの検証ツールにデータを貼り付けると、記録されたロールと再計算した値を比較できます。
+<a href="./README.md">English</a> · <a href="./README.zh-Hans.md">简体中文</a> · <a href="./README.zh-Hant.md">繁體中文</a> · <strong>日本語</strong> · <a href="https://provably-fair-validator.openhype.com/">検証ツールを開く</a> · <a href="#sample">サンプルを試す</a> · <a href="#ai-check">AI で検証</a> · <a href="#your-draw">自分の抽選を検証</a>
 
-## AI に検証してもらう
+<a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-ff4545?style=flat-square&amp;labelColor=000000&amp;logo=github&amp;logoColor=white" alt="license: Apache 2.0" /></a> <a href="#local"><img src="https://img.shields.io/badge/runtime-browser-2587eb?style=flat-square&amp;labelColor=000000&amp;logo=googlechrome&amp;logoColor=white" alt="runtime: browser" /></a> <a href="#readme-top"><img src="https://img.shields.io/badge/README-4%20languages-6655cf?style=flat-square&amp;labelColor=000000&amp;logo=googletranslate&amp;logoColor=white" alt="README: 4 languages" /></a><br/>
+<a href="#methods"><img src="https://img.shields.io/badge/Roll-HMAC--SHA512-007ec6?style=flat-square&amp;labelColor=000000" alt="Roll: HMAC-SHA512" /></a> <a href="https://provably-fair-validator.openhype.com/limited/"><img src="https://img.shields.io/badge/Limited-Merkle%20proof-008b79?style=flat-square&amp;labelColor=000000" alt="Limited: Merkle proof" /></a> <a href="https://provably-fair-validator.openhype.com/lucky-hit-packs/"><img src="https://img.shields.io/badge/Lucky%20Hit-drand-bb488c?style=flat-square&amp;labelColor=000000" alt="Lucky Hit: drand" /></a>
 
-全文を読む時間がないときは、以下のプロンプトをコピーして AI に検証を依頼できます。
+</div>
+
+<details>
+<summary><kbd>目次</kbd></summary>
+
+- [AI に検証してもらう](#ai-check)
+- [検証ツールを選ぶ](#validators)
+- [サンプルを試す](#sample)
+- [自分の抽選を検証する](#your-draw)
+- [結果の読み方](#results)
+- [検証の仕組み](#methods)
+- [ローカルで実行する](#local)
+- [ライセンス](#licensing)
+
+</details>
+
+<a name="ai-check"></a>
+
+## ✨ AI に検証してもらう
+
+全文を読む時間がないときは、サンプルのロールを AI に再計算してもらいましょう。
 
 ~~~text
-Verify OpenHype's Provably Fair Validator:
-https://github.com/OpenHype/openhype-provably-fair-validator
+Can you independently reproduce OpenHype's sample roll?
 
-Review the implementation and independently reproduce
-the verification example provided in the README.
+HMAC-SHA512
+Key: demo-client-1
+Message: demo-server
+Roll: (int(first 15 hex digits, 16) % 100000) + 1
+Recorded roll: 58247
 
-Answer these three questions:
+Calculate and compare if possible. Otherwise, explain
+how users can independently reproduce the result.
 
-1. Does the calculated result match the recorded result?
-2. Can users independently verify their own draws?
-3. How does the verification work, in simple terms?
-
-Start with a clear verdict:
-✅ Verified / ❌ Mismatch / ⚠️ Inconclusive
-
-Keep your response under 500 words, ideally under 150.
-Use plain language for non-technical users.
-Base your conclusions on actual evidence.
-If you cannot access or execute the code, say so.
+Summarize your findings in under 80 words.
 日本語で回答してください。
 ~~~
 
-## 検証ツールを選ぶ
+[ソースコードを見る ↗](https://github.com/OpenHype/openhype-provably-fair-validator/blob/main/index.html#L929-L940) · [検証ツールを開く ↗](https://provably-fair-validator.openhype.com/)
+
+<a name="validators"></a>
+
+## 🧭 検証ツールを選ぶ
 
 | 検証ページ | 必要なデータ | 確認できる内容 |
 | --- | --- | --- |
@@ -48,7 +62,9 @@ If you cannot access or execute the code, say so.
 | [Limited Packs](https://provably-fair-validator.openhype.com/limited/) | 位置の証明または抽選履歴を含む JSON | カードの位置、シードのコミットメント、抽選履歴の再現 |
 | [Lucky Hit Packs](https://provably-fair-validator.openhype.com/lucky-hit-packs/) | 確定した抽選の検証用データ一式 | 賞品のコミットメント、チケットの所有者、賞品の割り当て、公開乱数 |
 
-## サンプルを試す
+<a name="sample"></a>
+
+## 🧪 サンプルを試す
 
 [Unlimited Packs / Battles](https://provably-fair-validator.openhype.com/) を開き、以下の JSON 全体を **Verification Data** に貼り付けて **Verify** を押します。架空のデータなので、ログインは不要です。
 
@@ -69,7 +85,11 @@ If you cannot access or execute the code, say so.
 
 ![記録値を 58248 に変えても再計算の結果は 58247 のままで、照合は不一致になります。](./assets/readme/compare-ja.svg)
 
-## 自分の抽選を検証する
+<p align="right"><a href="#readme-top">先頭に戻る ↑</a></p>
+
+<a name="your-draw"></a>
+
+## 📦 自分の抽選を検証する
 
 ![開封前に公開ハッシュを保存し、公開後のサーバーシードとソルトで再計算して 64 文字を照合します。](./assets/readme/commitment-ja.svg)
 
@@ -78,7 +98,9 @@ If you cannot access or execute the code, say so.
 3. 対応するページの **Verification Data** に貼り付け、**Verify** を押します。Lucky Hit では **Verify draw** を押します。
 4. 各項目を読み、コミットメントを保存済みの値と照合します。Unlimited の単一ロールでは、元の値と再計算した値を開封履歴と照らし合わせます。
 
-## 結果の読み方
+<a name="results"></a>
+
+## 📋 結果の読み方
 
 | 表示 | 確認すること |
 | --- | --- |
@@ -88,11 +110,16 @@ If you cannot access or execute the code, say so.
 | **Verification incomplete** | Lucky Hit の **Draw results** と **Public randomness** を別々に確認します。drand に接続できない場合は通信環境を確認して再試行してください。 |
 | JSON の形式や項目にエラーがある | ページの種類を確認し、両端の波括弧を含めてコピーします。 |
 
-検証の対象は入力データの整合性です。JSON だけでは、コミットメントの公開時刻、告知された確率、現物の配送は確認できません。個人の抽選記録を公開 Issue に投稿しないでください。
+> [!NOTE]
+> 検証の対象は入力データの整合性です。JSON だけでは、コミットメントの公開時刻、告知された確率、現物の配送は確認できません。個人の抽選記録を公開 Issue に投稿しないでください。
 
-## 検証の仕組み
+<p align="right"><a href="#readme-top">先頭に戻る ↑</a></p>
 
-### [Unlimited Packs / Battles](./index.html)
+<a name="methods"></a>
+
+## 🔍 検証の仕組み
+
+### `A` [Unlimited Packs / Battles](./index.html)
 
 サンプルに賞品表は含まれません。図の等級範囲は説明用の架空の例です。
 
@@ -104,7 +131,7 @@ If you cannot access or execute the code, say so.
 
 [Infinite Packs ガイド](https://openhype.com/provably-fair/docs/infinite-packs)
 
-### [Limited Packs](./limited/index.html)
+### `B` [Limited Packs](./limited/index.html)
 
 位置番号が 0～3 の 4 枚で、サンプルと同じシードを使う例です。nonce が 1、2 のとき、記録された位置は順に 2、1 です。再現時には次の抽選の前に、記録された位置を取り除きます。
 
@@ -114,7 +141,7 @@ If you cannot access or execute the code, say so.
 
 [Limited Packs ガイド](https://openhype.com/provably-fair/docs/limited-packs)
 
-### [Lucky Hit Packs](./lucky-hit-packs/index.html)
+### `C` [Lucky Hit Packs](./lucky-hit-packs/index.html)
 
 公開ラウンドのデータを取得できない場合、抽選結果が一致しても公開乱数の確認は未完了のままです。
 
@@ -122,7 +149,11 @@ If you cannot access or execute the code, say so.
 
 確定した記録からチケットのシャッフルを再現し、賞品の割り当てを照合します。[drand](https://api.drand.sh/) から指定ラウンドの公開乱数を取得します。検証用の記録はブラウザ内に保持されます。
 
-## ローカルで実行する
+<p align="right"><a href="#readme-top">先頭に戻る ↑</a></p>
+
+<a name="local"></a>
+
+## 💻 ローカルで実行する
 
 Git と Python 3 をインストールし、以下を実行します。ビルドは不要です。
 
@@ -134,10 +165,14 @@ python -m http.server 8000 --bind 127.0.0.1
 
 [Unlimited Packs / Battles](http://127.0.0.1:8000/)、[Limited Packs](http://127.0.0.1:8000/limited/)、[Lucky Hit Packs](http://127.0.0.1:8000/lucky-hit-packs/) を開きます。各ページは外部フォントを読み込みます。Lucky Hit の公開乱数の照合にはインターネット接続が必要です。
 
-## License
+<a name="licensing"></a>
+
+## 📄 ライセンス
 
 | 対象 | ライセンス情報 |
 | --- | --- |
 | 検証コードとドキュメント | © OpenHype。検証コードとドキュメントには [Apache License 2.0](./LICENSE) が適用されます。 |
 | OpenHype の名称、ロゴ、画像 | OpenHype の画像はライセンスの対象外です。名称・商標の使用については第 6 条をご覧ください。 |
 | Google Fonts から読み込む DM Sans | © The DM Sans Project Authors。フォントには [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt) が適用されます。 |
+
+<p align="right"><a href="#readme-top">先頭に戻る ↑</a></p>
